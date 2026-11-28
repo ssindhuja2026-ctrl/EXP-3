@@ -65,7 +65,8 @@ To control the status of the given lamp by using two-way switches.
 
 ### Tabulation 2: Truth table – cross connection
 
-![Uploading WhatsApp Image 2026-11-28 at 11.30.46 PM (1).jpeg…]()
+<img width="1080" height="558" alt="WhatsApp Image 2026-11-28 at 11 30 46 PM (1)" src="https://github.com/user-attachments/assets/2a8dd28c-683a-4d69-9e36-599c0f27cf0e" />
+
 
 
 ## SIMULATION USING PROTEUS
