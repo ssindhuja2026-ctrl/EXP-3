@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Sindhuja S| **Reg. No.:** |26017254 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 28.11.2026| **Batch / Section:** |26ODJ153 |
 
 ---
 
@@ -45,41 +45,28 @@ To control the status of the given lamp by using two-way switches.
 
 ## A. DIRECT CONNECTION
 
-### Circuit diagram
+### Circuit diagra
+<img width="1280" height="598" alt="WhatsApp Image 2026-11-28 at 11 28 38 PM" src="https://github.com/user-attachments/assets/e4985efb-ca56-4152-8138-95e6997dce20" />
 
-*[ Insert the direct connection circuit diagram here ]*
 
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="1280" height="620" alt="WhatsApp Image 2026-11-28 at 11 28 37 PM" src="https://github.com/user-attachments/assets/1942811e-7e3a-4230-89cb-c5991f5b0692" />
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
 
-## B. CROSS CONNECTION
 
 ### Circuit diagram
 
-*[ Insert the cross connection circuit diagram here ]*
+<img width="876" height="523" alt="WhatsApp Image 2026-11-28 at 11 30 46 PM" src="https://github.com/user-attachments/assets/4929eb0c-71d5-443d-a0c2-b0d492430671" />
 
 **Figure 2:** Staircase wiring – cross connection
 
 ### Tabulation 2: Truth table – cross connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+![Uploading WhatsApp Image 2026-11-28 at 11.30.46 PM (1).jpeg…]()
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
 
 ## SIMULATION USING PROTEUS
 
@@ -87,13 +74,15 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 
 ### A. Direct connection – simulation
 
-*[ Paste the Proteus direct connection simulation screenshot here ]*
+<img width="1157" height="696" alt="Screenshot 2026-11-20 154236" src="https://github.com/user-attachments/assets/f7a330b4-b841-4fd3-b184-3e4819298036" />
+
 
 **Figure 3:** Proteus simulation – direct connection
 
 ### B. Cross connection – simulation
 
-*[ Paste the Proteus cross connection simulation screenshot here ]*
+<img width="1192" height="782" alt="Screenshot 2026-11-20 153608" src="https://github.com/user-attachments/assets/71d68a69-4ba0-4fc4-9f42-5edb664cba65" />
+
 
 **Figure 4:** Proteus simulation – cross connection
 
